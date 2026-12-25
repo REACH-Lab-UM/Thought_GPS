@@ -1,0 +1,14 @@
+{
+  "name": "psychosocial-goal-progress-backend",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "postinstall": "node scripts/local.mjs install",
+    "dev": "node scripts/local.mjs dev",
+    "start": "node scripts/local.mjs start",
+    "create-user": "node scripts/local.mjs create-user"
+  }
+}
